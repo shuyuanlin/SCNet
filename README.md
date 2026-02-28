@@ -1,0 +1,2 @@
+# SCNet
+AAAI 2026
